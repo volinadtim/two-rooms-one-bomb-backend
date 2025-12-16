@@ -1,0 +1,6 @@
+FROM nginx:alpine
+
+COPY default.conf /etc/nginx/nginx.conf
+
+# Copy React build output to nginx html folder
+COPY frontend-dist/ /usr/share/nginx/html/
